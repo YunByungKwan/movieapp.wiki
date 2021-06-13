@@ -6,16 +6,16 @@ public class MovieDetailViewModelTest {
     public TestRule rule = new InstantTaskExecutorRule();
 
     @Mock
-    public MovieRepositoryImpl repo;
+    private MovieRepositoryImpl repo;
 
-    public MovieDetailViewModel vm;
+    private MovieDetailViewModel vm;
 
-    public DetailMovieResponse detailMovieRes;
-    public CommentResponse commentRes;
-    public Response res;
+    private DetailMovieResponse detailMovieRes;
+    private CommentResponse commentRes;
+    private Response res;
 
-    public final int id = 0;
-    public HashMap<String, Object> param;
+    private final int id = 0;
+    private HashMap<String, Object> param;
 
     @Before
     public void setUp() {
